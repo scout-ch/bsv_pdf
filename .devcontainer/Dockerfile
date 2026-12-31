@@ -1,4 +1,4 @@
-FROM node:14-alpine
+FROM node:26-alpine
 RUN apk update && apk add git
 
 # set working directory
